@@ -240,8 +240,8 @@
     "updated_at": "2026-11-04 20:51:23"
   },
   "20543": {
-    "hash": "434d0da08cf664990a64ff6e3ce5cc66",
-    "image_url": "https://www.kaikatsu.jp/shop/images/2026/20543_1.png",
+    "hash": "fa79c0f3f473778a67af14d7ddd5fde0",
+    "image_url": "https://www.kaikatsu.jp/shop/images/2026/20543_1204price.png",
     "prices": {
       "annotation_weekend_1": "土日・祝日はパック料金に330円が加算されます。",
       "private_weekday_basic_taxfee": 480,
@@ -261,7 +261,7 @@
       "private_weekday_3h_taxfee": 7900,
       "private_weekend_3h_taxfee": 8230
     },
-    "updated_at": "2026-11-20 07:16:59"
+    "updated_at": "2026-12-05 07:03:38"
   },
   "20941": {
     "hash": "ce054802dd50acd7ebedb82c1eb08f10",
