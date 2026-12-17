@@ -1179,7 +1179,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 38.148693,
     "lng": 140.883362,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20132",
@@ -2402,7 +2402,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 36.995453,
     "lng": 140.907684,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20171",
@@ -2485,7 +2485,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 43.00618,
     "lng": 141.42952,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20172",
@@ -2568,7 +2568,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 43.028404,
     "lng": 141.448929,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20173",
@@ -2901,7 +2901,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 38.052776,
     "lng": 140.731064,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20192",
@@ -3042,7 +3042,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 35.903152,
     "lng": 140.064667,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20205",
@@ -3119,7 +3119,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 36.101944,
     "lng": 140.195541,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20206",
@@ -3196,7 +3196,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 36.399719,
     "lng": 140.505432,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20208",
@@ -3273,7 +3273,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 36.347263,
     "lng": 140.45343,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20210",
@@ -3670,7 +3670,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 36.420864,
     "lng": 139.059097,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20225",
@@ -3875,7 +3875,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 36.372562,
     "lng": 139.059586,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20229",
@@ -4892,7 +4892,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 35.846737,
     "lng": 139.859772,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20250",
@@ -5659,7 +5659,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 35.718021,
     "lng": 140.134659,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20265",
@@ -6028,7 +6028,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 35.649021,
     "lng": 140.043198,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20275",
@@ -6425,7 +6425,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 35.792488,
     "lng": 140.323334,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20285",
@@ -9095,7 +9095,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 35.755371,
     "lng": 139.73703,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20329",
@@ -9236,7 +9236,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 35.749813,
     "lng": 139.803101,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20332",
@@ -9377,7 +9377,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 35.558941,
     "lng": 139.403107,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20335",
@@ -9767,7 +9767,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 35.573883,
     "lng": 139.365433,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20342",
@@ -9972,7 +9972,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 35.350418,
     "lng": 139.531662,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20345",
@@ -10107,7 +10107,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 35.416225,
     "lng": 139.57341,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20351",
@@ -10862,7 +10862,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 35.440048,
     "lng": 139.363113,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20359",
@@ -12327,7 +12327,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 36.667816,
     "lng": 137.211349,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20403",
@@ -13019,7 +13019,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 35.335396,
     "lng": 136.621475,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20436",
@@ -14778,7 +14778,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 34.875069,
     "lng": 136.554642,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20480",
@@ -15488,7 +15488,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 34.970539,
     "lng": 138.389786,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20497",
@@ -16710,7 +16710,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 34.689896,
     "lng": 135.636978,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20537",
@@ -16787,7 +16787,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 34.40448,
     "lng": 135.315277,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20542",
@@ -16864,7 +16864,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 34.627731,
     "lng": 135.480728,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20543",
@@ -17154,7 +17154,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 34.532494,
     "lng": 135.46431,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20553",
@@ -17608,7 +17608,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 34.80756,
     "lng": 134.662598,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20561",
@@ -19357,7 +19357,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 34.236008,
     "lng": 135.166321,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20591",
@@ -19836,7 +19836,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 35.476364,
     "lng": 134.217896,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20611",
@@ -19977,7 +19977,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 35.365921,
     "lng": 132.741592,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20622",
@@ -20054,7 +20054,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 34.628674,
     "lng": 133.922333,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20623",
@@ -20397,7 +20397,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 34.523746,
     "lng": 133.758911,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20627",
@@ -21873,7 +21873,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 34.321281,
     "lng": 134.041245,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20666",
@@ -22142,7 +22142,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 34.981709,
     "lng": 136.612045,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20692",
@@ -22468,7 +22468,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 34.969498,
     "lng": 136.623795,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20705",
@@ -23926,7 +23926,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 33.885635,
     "lng": 130.880066,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20810",
@@ -27695,7 +27695,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 34.674286,
     "lng": 135.502121,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20903",
@@ -30248,7 +30248,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 35.619289,
     "lng": 139.704773,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20936",
@@ -31436,7 +31436,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 35.769573,
     "lng": 140.2995,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20952",
@@ -32083,7 +32083,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 35.528835,
     "lng": 139.697815,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20961",
@@ -33369,7 +33369,7 @@
     "last_price_change_date": "2026/11/17",
     "lat": 34.705303,
     "lng": 137.733337,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20975",
