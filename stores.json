@@ -13235,7 +13235,7 @@
     "last_price_change_date": "2026/11/24",
     "lat": 36.06271,
     "lng": 136.222382,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20435",
@@ -33514,7 +33514,7 @@
     "last_price_change_date": "2026/11/24",
     "lat": 35.707867,
     "lng": 139.772858,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20968",
@@ -33776,7 +33776,7 @@
     "last_price_change_date": "2026/11/24",
     "lat": 35.707001,
     "lng": 139.774277,
-    "has_diff": true
+    "has_diff": false
   },
   {
     "店舗コード": "20970",
