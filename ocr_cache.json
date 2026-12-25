@@ -3918,5 +3918,63 @@
       "private_weekend_night8_taxfee": 2590
     },
     "updated_at": "2026-12-21 03:36:09"
+  },
+  "20708": {
+    "hash": "47617ad18af6f4aa6cec1ed4f697dea2",
+    "image_url": "https://www.kaikatsu.jp/shop/images/2026/20708_20261225.png",
+    "prices": {
+      "annotation_weekend_1": "金・祝前日PM6:00~ と土日・祝日はパック料金に330円が加算されます。",
+      "private_weekday_basic_taxfee": 430,
+      "private_weekend_basic_taxfee": 430,
+      "private_weekday_10_taxfee": 140,
+      "private_weekend_10_taxfee": 140,
+      "private_weekday_3h_taxfee": 1560,
+      "private_weekend_3h_taxfee": 1890,
+      "private_weekday_6h_taxfee": 2570,
+      "private_weekend_6h_taxfee": 2900,
+      "private_weekday_9h_taxfee": 3430,
+      "private_weekend_9h_taxfee": 3760,
+      "private_weekday_12h_taxfee": 4150,
+      "private_weekend_12h_taxfee": 4480,
+      "private_weekday_15h_taxfee": 5170,
+      "private_weekend_15h_taxfee": 5500,
+      "private_weekday_18h_taxfee": 5990,
+      "private_weekend_18h_taxfee": 6320,
+      "private_weekday_21h_taxfee": 6680,
+      "private_weekend_21h_taxfee": 7010,
+      "private_weekday_24h_taxfee": 6880,
+      "private_weekend_24h_taxfee": 7210
+    },
+    "updated_at": "2026-12-26 04:56:57"
+  },
+  "20890": {
+    "hash": "84e8e57ebcb9ce830c1e2f9a24ed999f",
+    "image_url": "https://www.kaikatsu.jp/shop/images/2026/20890_1225price.png",
+    "prices": {
+      "annotation_weekend_1": "金・祝前日PM6:00~ と土日・祝日はパック料金に220円が加算されます。",
+      "private_weekday_basic_taxfee": 470,
+      "private_weekend_basic_taxfee": 470,
+      "private_weekday_10_taxfee": 150,
+      "private_weekend_10_taxfee": 150,
+      "private_weekday_3h_taxfee": 1670,
+      "private_weekend_3h_taxfee": 1890,
+      "private_weekday_6h_taxfee": 2710,
+      "private_weekend_6h_taxfee": 2930,
+      "private_weekday_9h_taxfee": 4140,
+      "private_weekend_9h_taxfee": 4360,
+      "private_weekday_12h_taxfee": 5180,
+      "private_weekend_12h_taxfee": 5400,
+      "private_weekday_15h_taxfee": 5990,
+      "private_weekend_15h_taxfee": 6210,
+      "private_weekday_18h_taxfee": 6160,
+      "private_weekend_18h_taxfee": 6380,
+      "private_weekday_21h_taxfee": 6610,
+      "private_weekend_21h_taxfee": 6830,
+      "private_weekday_24h_taxfee": 7030,
+      "private_weekend_24h_taxfee": 7250,
+      "private_weekday_night8_taxfee": 2710,
+      "private_weekend_night8_taxfee": 2930
+    },
+    "updated_at": "2026-12-26 04:57:04"
   }
 }
